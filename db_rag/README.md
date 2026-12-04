@@ -172,3 +172,11 @@ The source tree is organized around schema discovery, knowledge preparation, ret
 | `retrieval/assemble/` | Deduplication and context-budget enforcement |
 | `system_prompt/` | Decomposition, rerank and SQL-generation prompts |
 | `application.py` | Dependency composition, startup readiness checks and LangGraph factory |
+
+## 10. Application Preview
+
+![DB-RAG chat interface](./screenshots/db_rag_screenshot_1.png)
+
+![DB-RAG query details](./screenshots/db_rag_screenshot_2.png)
+
+![DB-RAG data visualization](./screenshots/db_rag_screenshot_3.png)
